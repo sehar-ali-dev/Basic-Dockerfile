@@ -1,0 +1,9 @@
+services:
+  greeter:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        NAME: ${NAME:-Captain}
+    environment:
+      - TARGET_NAME=${NAME:-Captain}
